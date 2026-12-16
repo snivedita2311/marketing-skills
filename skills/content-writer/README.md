@@ -4,7 +4,7 @@ A reusable Agent Skill for B2B SaaS, technology, and AI articles. It supports th
 
 ## Install in Codex
 
-Open a checkout of this repository in Codex and select `$content-writer`. Codex discovers this package from `.agents/skills/content-writer/`. To use the skill in another repository, copy the entire `content-writer` folder into that repository's `.agents/skills/`. To use it across your local projects, copy the folder into `~/.agents/skills/`. Use one installation per scope and avoid duplicate copies visible to the same project. Open a new Codex chat or restart Codex if the skill does not appear.
+Open a checkout of this repository in Codex and select `$content-writer`. The source lives in `skills/content-writer/`, and Codex discovers it through the link in `.agents/skills/`. To use the skill in another repository, copy the entire source folder into that repository's `.agents/skills/`. To use it across your local projects, copy the folder into `~/.agents/skills/`. Use one installation per scope and avoid duplicate copies visible to the same project. Open a new Codex chat or restart Codex if the skill does not appear.
 
 The skill has no scripts or required connectors. Give it direct source links or access to research tools when the article depends on external evidence.
 

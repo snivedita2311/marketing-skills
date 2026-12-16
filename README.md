@@ -1,34 +1,24 @@
 # Marketing Skills
 
-Codex skills for B2B SaaS marketing.
+Reusable Agent Skills for B2B SaaS marketing.
 
-## Content Writer and Content Reviewer
+## Skills
 
-- [$content-writer](.agents/skills/content-writer/README.md) plans B2B articles and drafts them after you explicitly approve the current outline.
-- [$content-reviewer](.agents/skills/content-reviewer/README.md) reviews an existing draft and returns anchored strategic feedback, exact suggested corrections, and verification gaps.
+- [Brief-to-Belief](skills/brief-to-belief/SKILL.md) researches reader questions, reviews existing coverage, and recommends an angle you can substantiate.
+- [Content Writer](skills/content-writer/README.md) turns a chosen angle into an outline and drafts the article after you explicitly approve the current outline.
+- [Content Reviewer](skills/content-reviewer/README.md) reviews a draft and returns anchored strategic feedback, exact suggested corrections, and verification gaps.
 
-From a checkout of this repository, open Codex at the repository root. Codex discovers both skills under `.agents/skills/`. To use them across projects, copy each complete skill directory into `~/.agents/skills/`.
+## Install in Codex
 
-Use `$brief-to-belief` to choose an angle, hand the chosen angle to `$content-writer`, and approve the proposed outline before asking it to draft. Use `$content-reviewer` on the draft with the brief and approved outline.
+Open a checkout of this repository in Codex. The links under `.agents/skills/` let Codex discover the skills stored in `skills/`.
 
-## Brief-to-belief
+To use a skill in another project, copy its complete folder from `skills/` into that project's `.agents/skills/`. To use it across local projects, copy the folder into `~/.agents/skills/`.
 
-[Brief-to-belief](brief-to-belief/SKILL.md) turns a rough SEO or thought-leadership brief into a choice about what to write. It checks published research, competitor coverage, live search results, LinkedIn, and Reddit. It ranks up to five questions and recommends one angle, with a working thesis and the next research step to test it.
+## Use the editorial workflow
 
-### Install Brief-to-belief
-
-Clone this repository and run these commands from its root:
-
-```sh
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills/brief-to-belief"
-cp brief-to-belief/SKILL.md "${CODEX_HOME:-$HOME/.codex}/skills/brief-to-belief/SKILL.md"
-```
-
-Running the copy command again updates your installed copy.
-
-### Use Brief-to-belief
-
-Invoke `$brief-to-belief` in Codex and include the topic and intended audience. Your company, product, and named competitors are optional. If you leave out the audience, the skill asks before it starts researching.
+1. Invoke `$brief-to-belief` with a topic and intended audience. Company, product, and named competitors are optional.
+2. Give the chosen angle and sources to `$content-writer`. Review and explicitly approve the current outline, then ask for the draft.
+3. Give the draft, brief, and approved outline to `$content-reviewer` for feedback.
 
 ```text
 $brief-to-belief
@@ -37,3 +27,7 @@ Topic: When should a growing SaaS company replace spreadsheet-based
 customer onboarding with a dedicated tool?
 Audience: Heads of Customer Success at B2B SaaS companies with 50–200 employees.
 ```
+
+## Repository layout
+
+The source for each skill lives under `skills/<name>/` and starts with a `SKILL.md`. References, templates, and test plans are included where the skill uses them. Edit the files in `skills/` and keep the Codex links pointed at those folders.

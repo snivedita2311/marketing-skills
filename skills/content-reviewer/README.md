@@ -4,7 +4,7 @@ A platform-independent editorial review skill for B2B SaaS, technology and AI co
 
 ## Install in a Codex repository
 
-Open a checkout of Marketing Skills in Codex. The skill is installed under `.agents/skills/content-reviewer/`. To use it in another repository, copy the entire `content-reviewer` folder into that repository’s `.agents/skills/`. To use it across local projects, copy it into `~/.agents/skills/`. See the [official skill guide](https://learn.chatgpt.com/docs/build-skills?kbid=111697) for discovery and use.
+Open a checkout of Marketing Skills in Codex. The source lives in `skills/content-reviewer/`, and Codex discovers it through the link in `.agents/skills/`. To use it in another repository, copy the entire source folder into that repository’s `.agents/skills/`. To use it across local projects, copy it into `~/.agents/skills/`. See the [official skill guide](https://learn.chatgpt.com/docs/build-skills?kbid=111697) for discovery and use.
 
 Invoke in Codex with `$content-reviewer` or select it from the skill list. Example:
 
